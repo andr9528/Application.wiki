@@ -1,1 +1,1 @@
-Welcome to the Application-Creator wiki!
+Welcome to the Application wiki!
