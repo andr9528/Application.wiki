@@ -1,0 +1,3 @@
+Text saved to the relative database will be formated using Markdown. On Preview or Print (to pdf) the Markdown is going to be translated into currectly viewed text, with all the common Markdown gadgets.
+
+Images in the text can be done via Markdown, as the load the images from a link, which can be saved on places like Imgur. Images for the sake of Images elsewhere will be done similarly, saving the link to the image in the relative database, thereby relying on other services to store the image.
